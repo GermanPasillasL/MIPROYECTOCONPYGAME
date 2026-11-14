@@ -72,5 +72,6 @@ Mi juego es un ejemplo de "tomar poco": solo uso `display`, `draw`, `event`, `ke
 | `v01` | Rama de integración: aquí se juntan las actividades y se prueba antes de pasar a `main`. |
 | `actividad1` | Primera sesión de Pygame: escena base con jugador, bolsas y camión. |
 | `actividad2` | Segunda sesión: tienda con mejoras y compañero recolector. |
+| `feature/audio-e-imagenes` | Avance: música de fondo (mp3) y secuencia de imágenes con temporizador (`main.py`, carpeta `media/`). |
 
 El detalle del flujo de trabajo está en [FLUJO.md](FLUJO.md).

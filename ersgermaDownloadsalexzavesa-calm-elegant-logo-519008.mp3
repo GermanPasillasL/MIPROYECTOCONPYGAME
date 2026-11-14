@@ -1,0 +1,68 @@
+[33mcommit 7fd663747778a127906a1ac45d141446f2722d22[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Sat Nov 7 16:36:26 2026 -0800
+
+    CONFIGURACION DEL PROYECTO
+
+[33mcommit ebe9f312479e38f3cd3800000eb190cd2d4dbaa0[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 67ca136 1bee657
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:26 2026 -0800
+
+    Merge v01 en main: primera versión estable del recolector
+
+[33mcommit 1bee657e7de99d08e6d85b53e6326caec6444034[m[33m ([m[1;31morigin/v01[m[33m, [m[1;32mv01[m[33m)[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:23 2026 -0800
+
+    Agrega FLUJO.md con la organización del trabajo en ramas
+
+[33mcommit 15aa00490ca8f877dfdfe43119356f37df4da5da[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:23 2026 -0800
+
+    Agrega investigación sobre Pygame y estructura de ramas al README
+
+[33mcommit 7ce92d20a5843ea4edf691843f310afbdbacc216[m
+Merge: e45dff3 bf957c0
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:22 2026 -0800
+
+    Merge actividad2 en v01: integra tienda y compañero
+
+[33mcommit e45dff316ede10f5976ae9c654c5328f45c4b460[m
+Merge: 67ca136 5d849c3
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:22 2026 -0800
+
+    Merge actividad1 en v01: integra la escena base
+
+[33mcommit bf957c0eafa5b39ace90d212a95aea77a12282ec[m[33m ([m[1;31morigin/actividad2[m[33m)[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:22 2026 -0800
+
+    Agrega tienda con mejoras y compañero recolector en actividad2
+
+[33mcommit 5d849c3b30c5b4feac4fa33302c3f7ee745c10c9[m[33m ([m[1;31morigin/actividad1[m[33m)[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:21 2026 -0800
+
+    Agrega requirements.txt con la versión de pygame usada
+
+[33mcommit a2c4f4ae1bd3df5de1717c8810068d424111ae5b[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:21 2026 -0800
+
+    Agrega escena base de Pygame: jugador, bolsas y camión en actividad1
+
+[33mcommit 67ca1368ac32550f3a08f545c1487e2ad032031c[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:20 2026 -0800
+
+    Agrega .gitignore para archivos de Python y VS Code
+
+[33mcommit 88557a92235afa0cde84ee5a248b6e2e6ebf860a[m
+Author: GermanPasillasL <2603230366@cesunbc.edu.mx>
+Date:   Fri Nov 6 17:41:18 2026 -0800
+
+    Crea README inicial con descripción del proyecto y autor
