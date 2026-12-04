@@ -79,5 +79,7 @@ El detalle del flujo de trabajo está en [FLUJO.md](FLUJO.md).
 
 ## Cómo ejecutarlo con Docker
 
+```
 docker compose build
 docker compose up
+```
