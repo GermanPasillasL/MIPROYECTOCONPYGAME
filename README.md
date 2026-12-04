@@ -75,3 +75,9 @@ Mi juego es un ejemplo de "tomar poco": solo uso `display`, `draw`, `event`, `ke
 | `feature/audio-e-imagenes` | Avance: música de fondo (mp3) y secuencia de imágenes con temporizador (`main.py`, carpeta `media/`). |
 
 El detalle del flujo de trabajo está en [FLUJO.md](FLUJO.md).
+
+
+## Cómo ejecutarlo con Docker
+
+docker compose build
+docker compose up
