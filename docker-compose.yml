@@ -1,0 +1,8 @@
+services:
+  juego:
+    build: .
+    environment:
+      - SDL_VIDEODRIVER=dummy
+      - SDL_AUDIODRIVER=dummy
+
+      
